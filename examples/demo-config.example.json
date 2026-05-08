@@ -1,0 +1,19 @@
+{
+  "product": "Diam Forge",
+  "mode": "public-showcase",
+  "execution_enabled": false,
+  "examples_are_non_executing": true,
+  "public_topics": [
+    "safety_architecture",
+    "approval_gates",
+    "validation_loops",
+    "trust_reporting"
+  ],
+  "private_topics": [
+    "terminal_execution",
+    "patch_engine",
+    "model_router",
+    "workspace_diagnostics"
+  ]
+}
+
