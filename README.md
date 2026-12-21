@@ -1,5 +1,8 @@
 # Diam Forge Showcase
 
+> Status: parked snapshot from May 2026. Documentation only — this repository
+> contains no runnable code, and the private core is not included.
+
 Diam Forge is a private AI-assisted software engineering cockpit focused on safe local automation, staged code changes, validation loops, rollback thinking, and trust-centered developer workflows.
 
 This public showcase explains the architecture and product direction without exposing the private autonomous runtime.
@@ -22,9 +25,9 @@ The private core contains the actual runtime. This showcase is intentionally doc
 
 ## Screenshots
 
-Add sanitized screenshots here:
+No screenshots are published yet. Planned sanitized screenshots:
 
-| Area | Screenshot |
+| Area | Planned file |
 | --- | --- |
 | Task cockpit | `screenshots/diamforge-task-cockpit.png` |
 | Validation loop | `screenshots/diamforge-validation-loop.png` |
@@ -45,6 +48,8 @@ Developer task
 ```
 
 ## Technologies Used
+
+In the private core and design (not in this showcase repository):
 
 - Python
 - Local web UI patterns
